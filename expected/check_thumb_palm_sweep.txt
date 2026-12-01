@@ -1,0 +1,20 @@
+L hand: 589 poses, 4 thumb proximal pieces x 13 palm pieces
+  L_Thumb_Proximal_Collision1  x L_Palm_Frame_Collision2  overlaps in 1 poses, at most 0.14 mm (yaw 0.000, CMC 1.571 rad)
+  L_Thumb_Proximal_Collision1  x L_Palm_Frame_Collision3  overlaps in 3 poses, at most 1.36 mm (yaw 0.000, CMC 1.571 rad)
+  L_Thumb_Proximal_Collision1  x L_Palm_Frame_Collision6  overlaps in 4 poses, at most 1.32 mm (yaw 0.000, CMC 1.571 rad)
+  L_Thumb_Proximal_Collision1  x L_Palm_Frame_Collision7  overlaps in 4 poses, at most 0.57 mm (yaw 0.000, CMC 1.571 rad)
+  L_Thumb_Proximal_Collision2  x L_Palm_Frame_Collision3  overlaps in 2 poses, at most 1.26 mm (yaw 0.000, CMC 1.571 rad)
+  L_Thumb_Proximal_Collision2  x L_Palm_Frame_Collision6  overlaps in 3 poses, at most 1.32 mm (yaw 0.000, CMC 1.571 rad)
+  L_Thumb_Proximal_Collision2  x L_Palm_Frame_Collision7  overlaps in 4 poses, at most 0.58 mm (yaw 0.000, CMC 1.571 rad)
+  L_Thumb_Proximal_Collision1: overlaps the palm in 5 of 589 poses, all with |yaw| <= 0.26 and CMC >= 1.48 rad
+  L_Thumb_Proximal_Collision2: overlaps the palm in 4 of 589 poses, all with |yaw| <= 0.26 and CMC >= 1.57 rad
+R hand: 589 poses, 4 thumb proximal pieces x 13 palm pieces
+  R_Thumb_Proximal_Collision1  x R_Palm_Frame_Collision2  overlaps in 1 poses, at most 0.14 mm (yaw 0.000, CMC 1.571 rad)
+  R_Thumb_Proximal_Collision1  x R_Palm_Frame_Collision3  overlaps in 3 poses, at most 1.39 mm (yaw 0.000, CMC 1.571 rad)
+  R_Thumb_Proximal_Collision1  x R_Palm_Frame_Collision6  overlaps in 4 poses, at most 1.38 mm (yaw 0.000, CMC 1.571 rad)
+  R_Thumb_Proximal_Collision1  x R_Palm_Frame_Collision7  overlaps in 4 poses, at most 0.61 mm (yaw 0.000, CMC 1.571 rad)
+  R_Thumb_Proximal_Collision2  x R_Palm_Frame_Collision3  overlaps in 2 poses, at most 1.28 mm (yaw 0.000, CMC 1.571 rad)
+  R_Thumb_Proximal_Collision2  x R_Palm_Frame_Collision6  overlaps in 3 poses, at most 1.34 mm (yaw 0.000, CMC 1.571 rad)
+  R_Thumb_Proximal_Collision2  x R_Palm_Frame_Collision7  overlaps in 4 poses, at most 0.60 mm (yaw 0.000, CMC 1.571 rad)
+  R_Thumb_Proximal_Collision1: overlaps the palm in 5 of 589 poses, all with |yaw| <= 0.26 and CMC >= 1.48 rad
+  R_Thumb_Proximal_Collision2: overlaps the palm in 4 of 589 poses, all with |yaw| <= 0.26 and CMC >= 1.57 rad

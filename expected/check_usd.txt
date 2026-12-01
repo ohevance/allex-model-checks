@@ -1,0 +1,46 @@
+creator: ['MuJoCo USD Converter v0.1.0'] | rigid bodies: 77
+
+1. bodies whose USD mass differs from the MJCF <inertial> mass:
+   Chest_Origin_Link    USD mass 1e-06 kg, inertia 1e-09 | MJCF mass 0, diaginertia 0.001 0.001 0.001
+   L_Palm_Link          USD mass 1e-06 kg, inertia 1e-09 | MJCF mass 0, diaginertia 0.001 0.001 0.001
+   L_Index_Fingertip    USD mass 0.001942807 kg, inertia 7.577e-08 | MJCF no <inertial>
+   L_Little_Fingertip   USD mass 0.001942807 kg, inertia 7.577e-08 | MJCF no <inertial>
+   L_Middle_Fingertip   USD mass 0.001942807 kg, inertia 7.577e-08 | MJCF no <inertial>
+   L_Ring_Fingertip     USD mass 0.001942807 kg, inertia 7.577e-08 | MJCF no <inertial>
+   L_Thumb_Fingertip    USD mass 0.001942805 kg, inertia 7.577e-08 | MJCF no <inertial>
+   orbbec_link          USD mass 1e-06 kg, inertia 1e-09 | MJCF no <inertial>
+   realsense_link       USD mass 1e-06 kg, inertia 1e-09 | MJCF no <inertial>
+   zed_camera_link      USD mass 1e-06 kg, inertia 1e-09 | MJCF no <inertial>
+   R_Palm_Link          USD mass 1e-06 kg, inertia 1e-09 | MJCF mass 0, diaginertia 0.001 0.001 0.001
+   R_Index_Fingertip    USD mass 0.001942807 kg, inertia 7.577e-08 | MJCF no <inertial>
+   R_Little_Fingertip   USD mass 0.001942807 kg, inertia 7.577e-08 | MJCF no <inertial>
+   R_Middle_Fingertip   USD mass 0.001942807 kg, inertia 7.577e-08 | MJCF no <inertial>
+   R_Ring_Fingertip     USD mass 0.001942807 kg, inertia 7.577e-08 | MJCF no <inertial>
+   R_Thumb_Fingertip    USD mass 0.001942812 kg, inertia 7.577e-08 | MJCF no <inertial>
+   total mass in the USD: 43.735785 kg
+
+2. physics:filteredPairs: 74 body pairs; bodies with collision shapes: 62
+   self collisions on the articulation root: physxArticulation:enabledSelfCollisions = True
+   L_Thumb_Proximal_Link: filtered against 59 bodies; not filtered against ['L_Thumb_Middle_Link', 'L_Thumb_Yaw_Link']
+   R_Thumb_Proximal_Link: filtered against 1 bodies; not filtered against 60 bodies; the one pair: ['L_Thumb_Proximal_Link']
+   collider L_Thumb_Proximal_Collision1: 2 mesh prims, physics:collisionEnabled ['None'] (None: not authored, so enabled)
+   collider R_Thumb_Proximal_Collision1: 2 mesh prims, physics:collisionEnabled ['None'] (None: not authored, so enabled)
+   PhysicsCollisionGroup prims: 0
+   pairs without L_Thumb_Proximal_Link: 15, e.g. ('L_Index_Roll_Link', 'L_Wrist_Pitch_Link'), ('L_Little_Roll_Link', 'L_Wrist_Pitch_Link')
+
+3. revolute joints: 60; with newton:mimicJoint: 13; with a PhysX mimic joint: 12
+   joint                      Newton: follows                 coef0     coef1 | PhysX: reference          offset   gearing
+   L_Index_DIP_Joint          L_Index_PIP_Joint           -0.003849  0.656296 | L_Index_PIP_Joint         0.0000 -0.656296
+   L_Thumb_IP_Joint           L_Thumb_MCP_Joint           -0.001500  0.731885 | L_Thumb_MCP_Joint         0.0000 -0.731885
+   Waist_Lower_Pitch_Joint    Waist_Pitch_Dummy_Joint       (unset)  1.000000 | -
+   Waist_Pitch_Dummy_Joint    Waist_Lower_Pitch_Joint       (unset)  1.000000 | Waist_Lower_Pitch_Joint   0.0000 -1.000000
+   Waist_Upper_Pitch_Joint    Waist_Lower_Pitch_Joint       (unset) -1.000000 | Waist_Lower_Pitch_Joint   0.0000  1.000000
+   joints that follow each other in the Newton schema: [('Waist_Lower_Pitch_Joint', 'Waist_Pitch_Dummy_Joint')]
+
+4. layer documentation: 6 absolute paths of the machine that built the file (5 under /tmp, 1 under a home directory)
+   /tmp/tmp0_po8uiq/ALLEX.usdc
+   /tmp/allex_v2_isaac_base.usd/usdex/ALLEX.usdc
+   /tmp/allex_v2_isaac_base.usd/temp/ALLEX.usd
+   /tmp/allex_v2_isaac_base.usd/ALLEX/payloads/base.usd
+   /tmp/allex_v2_isaac_base.usd/ALLEX/ALLEX.usda
+   /home/<user>/.../usd/ALLEX.usd

@@ -1,0 +1,40 @@
+left/right body pairs with an inertial: 28
+link                       centre of mass   inertia tensor
+Elbow_Link                           same             same   
+Forearm_Link                         same             same   
+Index_Distal_Link                    same             same   
+Index_Middle_Link                    same             same   
+Index_Proximal_Link                  same             same   
+Index_Roll_Link                      same             same   
+Little_Distal_Link                   same             same   
+Little_Middle_Link                   same             same   
+Little_Proximal_Link                 same             same   
+Little_Roll_Link                     same             same   
+Middle_Distal_Link                   same             same   
+Middle_Middle_Link                   same             same   
+Middle_Proximal_Link                 same             same   
+Middle_Roll_Link                     same             same   
+Palm_Link                            both             both   
+Ring_Distal_Link                     same             same   
+Ring_Middle_Link                     same             same   
+Ring_Proximal_Link                   same             same   
+Ring_Roll_Link                       same             same   
+Shoulder_Pitch_Link              mirrored         mirrored   
+Shoulder_RollYaw_Link                same             same   
+Thumb_Distal_Link                mirrored         mirrored   
+Thumb_Middle_Link                mirrored         mirrored   
+Thumb_Proximal_Link              mirrored         mirrored   
+Thumb_Yaw_Link                   mirrored         mirrored   
+Upper_Arm_Link                       same             same   principal moments differ by up to 1.5e-07 kg m2 (0.0024 %)
+Wrist_Pitch_Link                     same         mirrored   <-- no single reading fits
+Wrist_Roll_Link                      same             same   
+
+L_Wrist_Pitch_Link: pos -0.0115 -0.0061 -0.1013  quat 0.9998356286 0.004005407735 0.0131161993 0.01185908277
+R_Wrist_Pitch_Link: pos -0.0115 -0.0061 -0.1013  quat 0.9998356286 -0.004005407735 0.0131161993 -0.01185908277
+distance between the right centre of mass and the mirror image of the left one: 12.2 mm
+mass 0.97383 kg -> gravity torque difference of up to m g d = 0.1165 N m
+L_Upper_Arm_Link: diaginertia 0.006281650 0.029898693 0.030695144
+R_Upper_Arm_Link: diaginertia 0.00628150 0.029898693 0.030695144
+
+left/right body pairs: 33; frames that are not mirror images (position above 1e-6 m or rotation above 1e-4):
+  Thumb_Yaw_Link: L pos 0.0098274 0.0210533 0.0360908 | R pos 0.0098263 -0.0210097 0.0360889 | difference 0.044 mm, rotation 0.0e+00

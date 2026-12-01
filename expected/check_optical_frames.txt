@@ -1,0 +1,23 @@
+camera links in the URDF (parent, rpy):
+  realsense_link     on Neck_Yaw_Link, rpy 0 0 0
+  orbbec_link        on Neck_Yaw_Link, rpy 0 0 0
+  zed_camera_link    on Neck_Yaw_Link, rpy 0 0 0
+
+frame                            format  +X       +Y       +Z       looks    image right  image down
+realsense_color_optical_frame    URDF    down     left     forward  forward  down         left
+                                 MJCF    right    up       backward forward  right        down
+                                 same position in both files: True; URDF frame = REP 103 frame of the MJCF camera turned 90.0 deg about its +Z axis
+realsense_depth_optical_frame    URDF    down     left     forward  forward  down         left
+                                 MJCF    right    up       backward forward  right        down
+                                 same position in both files: True; URDF frame = REP 103 frame of the MJCF camera turned 90.0 deg about its +Z axis
+orbbec_color_optical_frame       URDF    down     left     forward  forward  down         left
+                                 MJCF    right    up       backward forward  right        down
+                                 same position in both files: True; URDF frame = REP 103 frame of the MJCF camera turned 90.0 deg about its +Z axis
+orbbec_depth_optical_frame       URDF    down     left     forward  forward  down         left
+                                 MJCF    right    up       backward forward  right        down
+                                 same position in both files: True; URDF frame = REP 103 frame of the MJCF camera turned 90.0 deg about its +Z axis
+zed_left_camera_optical_frame    URDF    down     left     forward  forward  down         left
+                                 MJCF    right    up       backward forward  right        down
+                                 same position in both files: True; URDF frame = REP 103 frame of the MJCF camera turned 90.0 deg about its +Z axis
+
+REP 103 optical frame on such a link, rpy = (-pi/2, 0, -pi/2): +X right, +Y down, +Z forward

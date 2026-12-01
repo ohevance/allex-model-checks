@@ -1,0 +1,23 @@
+zero-mass bodies with non-zero inertia: ['Chest_Origin_Link', 'L_Palm_Link', 'R_Palm_Link']
+  Chest_Origin_Link: parent=Waist_Upper_Pitch_Link, children=['Neck_Pitch_Link', 'L_Shoulder_Pitch_Link', 'R_Shoulder_Pitch_Link'], own joints=[]
+  L_Palm_Link: parent=L_Wrist_Pitch_Link, children=['L_Thumb_Yaw_Link', 'L_Index_Roll_Link', 'L_Middle_Roll_Link', 'L_Ring_Roll_Link', 'L_Little_Roll_Link'], own joints=[]
+  R_Palm_Link: parent=R_Wrist_Pitch_Link, children=['R_Thumb_Yaw_Link', 'R_Index_Roll_Link', 'R_Middle_Roll_Link', 'R_Ring_Roll_Link', 'R_Little_Roll_Link'], own joints=[]
+joint                          composite inertia about joint axis [kg m^2]   of which placeholder   placeholder / physical
+  R_Wrist_Yaw_Joint                0.006447               0.001000               18.4 %
+  L_Wrist_Yaw_Joint                0.006447               0.001000               18.4 %
+  R_Shoulder_Yaw_Joint             0.016593               0.001000                6.4 %
+  L_Shoulder_Yaw_Joint             0.016594               0.001000                6.4 %
+  R_Wrist_Pitch_Joint              0.018498               0.001000                5.7 %
+  L_Wrist_Pitch_Joint              0.018498               0.001000                5.7 %
+  R_Wrist_Roll_Joint               0.026773               0.001000                3.9 %
+  L_Wrist_Roll_Joint               0.026774               0.001000                3.9 %
+  Waist_Yaw_Joint                  1.152556               0.003000                0.3 %
+  R_Elbow_Joint                    0.415041               0.001000                0.2 %
+  L_Elbow_Joint                    0.415042               0.001000                0.2 %
+  Waist_Upper_Pitch_Joint          2.369672               0.003000                0.1 %
+  L_Shoulder_Pitch_Joint           1.627745               0.001000                0.1 %
+  R_Shoulder_Pitch_Joint           1.632214               0.001000                0.1 %
+  R_Shoulder_Roll_Joint            1.706084               0.001000                0.1 %
+  L_Shoulder_Roll_Joint            1.706086               0.001000                0.1 %
+  Waist_Lower_Pitch_Joint          5.560190               0.003000                0.1 %
+armature of the most affected joints: {'R_Wrist_Yaw_Joint': '0.007602', 'L_Wrist_Yaw_Joint': '0.007602', 'R_Shoulder_Yaw_Joint': '0.051135', 'L_Shoulder_Yaw_Joint': '0.051135', 'R_Wrist_Pitch_Joint': '0.001369', 'L_Wrist_Pitch_Joint': '0.001369', 'R_Wrist_Roll_Joint': '0.001691', 'L_Wrist_Roll_Joint': '0.001691'}

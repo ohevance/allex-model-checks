@@ -1,0 +1,21 @@
+compiler: {'angle': 'radian', 'autolimits': 'true', 'meshdir': '../meshes'}
+default class visual: geom {'group': '2', 'type': 'mesh', 'contype': '0', 'conaffinity': '0'}
+default class collision: geom {'group': '3', 'type': 'mesh'}
+
+bodies without <inertial>:
+  realsense_link       no geom, no joint: stays massless
+  orbbec_link          no geom, no joint: stays massless
+  zed_camera_link      no geom, no joint: stays massless
+  L_Thumb_Fingertip    geom class visual, mesh L_Thumb_Distal_Pad   -> 1.9428 g (enclosed volume 1.5193 cm3); parent L_Thumb_Distal_Link 5.04 g
+  L_Index_Fingertip    geom class visual, mesh Finger_Distal_Pad    -> 1.9428 g (enclosed volume 1.5193 cm3); parent L_Index_Distal_Link 5.04 g
+  L_Middle_Fingertip   geom class visual, mesh Finger_Distal_Pad    -> 1.9428 g (enclosed volume 1.5193 cm3); parent L_Middle_Distal_Link 5.04 g
+  L_Ring_Fingertip     geom class visual, mesh Finger_Distal_Pad    -> 1.9428 g (enclosed volume 1.5193 cm3); parent L_Ring_Distal_Link 5.04 g
+  L_Little_Fingertip   geom class visual, mesh Finger_Distal_Pad    -> 1.9428 g (enclosed volume 1.5193 cm3); parent L_Little_Distal_Link 5.04 g
+  R_Thumb_Fingertip    geom class visual, mesh R_Thumb_Distal_Pad   -> 1.9428 g (enclosed volume 1.5193 cm3); parent R_Thumb_Distal_Link 5.04 g
+  R_Index_Fingertip    geom class visual, mesh Finger_Distal_Pad    -> 1.9428 g (enclosed volume 1.5193 cm3); parent R_Index_Distal_Link 5.04 g
+  R_Middle_Fingertip   geom class visual, mesh Finger_Distal_Pad    -> 1.9428 g (enclosed volume 1.5193 cm3); parent R_Middle_Distal_Link 5.04 g
+  R_Ring_Fingertip     geom class visual, mesh Finger_Distal_Pad    -> 1.9428 g (enclosed volume 1.5193 cm3); parent R_Ring_Distal_Link 5.04 g
+  R_Little_Fingertip   geom class visual, mesh Finger_Distal_Pad    -> 1.9428 g (enclosed volume 1.5193 cm3); parent R_Little_Distal_Link 5.04 g
+
+URDF: 10 fingertip links without <inertial>; total mass 43.716351 kg
+MJCF: <inertial> elements add up to 43.716351 kg; inferred on top 19.428 g -> 43.735779 kg

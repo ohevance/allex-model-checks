@@ -1,0 +1,18 @@
+collision mesh files: 69; triangles: 540750; median per file: 1004
+convex hull vertices: 118485 in total; median per file: 492
+
+file                               triangles  share hull vertices     size
+Forearm_Collision3.stl                182506  33.8%         35575    9.1 MB
+Forearm_Collision1.stl                146012  27.0%         17013    7.3 MB
+Forearm_Collision2.stl                 96066  17.8%          7805    4.8 MB
+Chest_Collision.stl                    19960   3.7%          9978    1.0 MB
+Neck_Pitch_Collision.stl               13702   2.5%          6823    0.7 MB
+Shoulder_RollYaw_Collision1.stl         4420   0.8%          2212    0.2 MB
+Neck_Yaw_Collision.stl                  4250   0.8%          2127    0.2 MB
+Finger_Distal_Collision.stl             3856   0.7%          1930    0.2 MB
+the three Forearm_Collision files: 424584 triangles = 78.5 % of all collision triangles
+mesh folder: 182.6 MB in 131 files; the three Forearm_Collision files: 21.2 MB
+
+byte-identical mesh files:
+  Forearm_Black.stl (visual) = Forearm_Collision1.stl (collision), 7.3 MB each
+  Forearm_Collision2.stl (collision) = Forearm_Gray.stl (visual), 4.8 MB each

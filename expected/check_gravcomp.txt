@@ -1,0 +1,21 @@
+joints with actuatorgravcomp="true": 14
+  L_Shoulder_Pitch_Joint, L_Shoulder_Roll_Joint, L_Shoulder_Yaw_Joint, L_Elbow_Joint
+  L_Wrist_Yaw_Joint, L_Wrist_Roll_Joint, L_Wrist_Pitch_Joint, R_Shoulder_Pitch_Joint
+  R_Shoulder_Roll_Joint, R_Shoulder_Yaw_Joint, R_Elbow_Joint, R_Wrist_Yaw_Joint
+  R_Wrist_Roll_Joint, R_Wrist_Pitch_Joint
+bodies: 77; with a gravcomp attribute: 0; default classes that set gravcomp: 0
+
+largest gravity torque over the joint's own range, and the error a kp-only actuator needs to hold it:
+  L_Shoulder_Pitch_Joint    29.65 N m at -1.685 rad   kp   5000   error 0.34 deg
+  L_Shoulder_Roll_Joint     31.54 N m at  1.577 rad   kp   5000   error 0.36 deg
+  L_Shoulder_Yaw_Joint       0.00 N m at  1.548 rad   kp   5000   error 0.00 deg
+  L_Elbow_Joint             12.05 N m at -1.785 rad   kp   2000   error 0.35 deg
+  L_Wrist_Yaw_Joint          0.00 N m at -1.644 rad   kp    750   error 0.00 deg
+  L_Wrist_Roll_Joint         1.29 N m at -0.873 rad   kp    600   error 0.12 deg
+  L_Wrist_Pitch_Joint        1.33 N m at  1.396 rad   kp    500   error 0.15 deg
+
+examples/mujoco/replay.py, lines that do the compensation by hand:
+  135: return sd.qfrc_bias
+  144: d.qfrc_applied[:] = gravity_comp()
+  153: g = d.qfrc_applied[dof]
+  154: m.jnt_actfrcrange[jid] = (-tau - g, tau - g)

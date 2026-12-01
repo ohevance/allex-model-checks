@@ -1,0 +1,16 @@
+demo1.npz: 6 arrays loaded with allow_pickle=False; dtype kinds ['U', 'f']; object arrays: 0
+    joint_names  <U23     (48,)
+    dt           float32  ()
+    q            float32  (8541, 48)
+    qd           float32  (8541, 48)
+    kp           float32  (8541, 48)
+    kv           float32  (8541, 48)
+hello.npz: 4 arrays loaded with allow_pickle=False; dtype kinds ['U', 'f']; object arrays: 0
+    joint_names  <U23     (48,)
+    dt           float32  ()
+    q            float32  (1680, 48)
+    qd           float32  (1680, 48)
+
+np.load calls in the examples:
+  examples/isaac/replay_physx.py:88: z = np.load(args.motion, allow_pickle=True)
+  examples/mujoco/replay.py:103: z = np.load(args.motion, allow_pickle=True)

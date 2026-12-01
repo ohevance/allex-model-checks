@@ -1,0 +1,89 @@
+left/right mesh pairs: 36; hull distance above 0.5 mm: 8
+hull distance of every pair [mm], largest first:
+  Palm_Back_Collision3       88.95   Palm_Back_Collision2       88.94   Palm_Back_Collision1       14.57
+  Thumb_Proximal_Collision1  12.37   Thumb_Distal_Collision      2.00   Thumb_Distal_Gray           2.00
+  Palm_Pad_Collision1         1.37   Shoulder_Pitch_White        1.29   Thumb_Proximal_Collision3   0.49
+  Palm_Pad_Collision2         0.38   Shoulder_Pitch_Collision3   0.24   Shoulder_Pitch_Collision2   0.20
+  Palm_Pad_Collision3         0.20   Palm_White                  0.12   Palm_Frame_Collision7       0.12
+  Thumb_Yaw_Collision         0.11   Palm_Frame_Collision1       0.11   Palm_Frame_Collision4       0.09
+  Palm_Frame_Collision5       0.08   Thumb_Proximal_Collision2   0.06   Palm_Frame_Collision3       0.05
+  Palm_Frame_Collision6       0.04   Palm_Frame_Collision2       0.03   Thumb_Proximal_Collision4   0.03
+  Shoulder_Pitch_Collision1   0.03   Thumb_Middle_Collision      0.02   Thumb_Proximal_Pad          0.01
+  Palm_Pad                    0.01   Palm_Gray                   0.01   Thumb_Distal_Pad            0.00
+  Thumb_Proximal_White        0.00   Thumb_Yaw_Gray              0.00   Thumb_Middle_Gray           0.00
+  Thumb_Middle_Pad            0.00   Shoulder_Pitch_Black        0.00   Thumb_Proximal_Gray         0.00
+
+pairs above 0.5 mm: box of the mirrored left | box of the right [mm]
+Palm_Back_Collision1          14.57 mm   triangles 426 | 300
+                             x  -44.18 ..  -23.25 |  -44.18 ..   -8.83
+                             y  -42.08 ..   42.96 |  -42.10 ..   42.96
+                             z  -36.21 ..   65.32 |  -36.25 ..   65.32
+Palm_Back_Collision2          88.94 mm   triangles 528 | 410
+                             x  -40.06 ..   -8.20 |  -40.43 ..   -8.20
+                             y  -48.21 ..  -28.76 |   28.99 ..   48.79
+                             z  -35.18 ..   60.81 |  -34.61 ..   60.81
+Palm_Back_Collision3          88.95 mm   triangles 406 | 504
+                             x  -40.43 ..   -8.20 |  -40.12 ..   -8.20
+                             y   28.99 ..   48.77 |  -48.21 ..  -28.76
+                             z  -34.66 ..   60.81 |  -35.18 ..   60.81
+Palm_Pad_Collision1            1.37 mm   triangles 560 | 582
+                             x   -7.92 ..    0.35 |   -7.92 ..    0.26
+                             y  -23.70 ..   23.99 |  -23.70 ..   23.99
+                             z  -36.86 ..   16.84 |  -36.86 ..   15.51
+Shoulder_Pitch_White           1.29 mm   triangles 19796 | 166614
+                             x -167.91 .. -146.62 | -167.91 .. -146.62
+                             y -181.14 ..  -16.64 | -181.14 ..  -16.64
+                             z  -60.00 ..   60.00 |  -60.00 ..   60.00
+Thumb_Distal_Collision         2.00 mm   triangles 3132 | 3036
+                             x   -8.00 ..    8.00 |  -10.00 ..    6.00
+                             y  -25.60 ..    7.92 |  -25.60 ..    7.92
+                             z   -5.84 ..    6.44 |   -5.84 ..    6.44
+Thumb_Distal_Gray              2.00 mm   triangles 31228 | 6324
+                             x   -8.00 ..    8.00 |  -10.00 ..    6.00
+                             y  -25.60 ..    7.91 |  -25.60 ..    7.92
+                             z   -3.50 ..    6.44 |   -3.50 ..    6.44
+Thumb_Proximal_Collision1     12.37 mm   triangles 880 | 1004
+                             x   -8.02 ..    8.00 |   -8.03 ..    8.00
+                             y  -21.99 ..    1.23 |  -22.04 ..    6.91
+                             z  -12.67 ..   22.34 |  -17.55 ..   22.34
+
+pieces that match a piece with another number on the other side:
+  L_Palm_Back_Collision2 ~ R_Palm_Back_Collision3: 0.26 mm
+  L_Palm_Back_Collision3 ~ R_Palm_Back_Collision2: 0.21 mm
+
+right thumb tip, hull distance to the mirrored left mesh [mm]:
+  Thumb_Distal_Gray        as published  2.00   moved by +2 mm in x  0.02
+  Thumb_Distal_Collision   as published  2.00   moved by +2 mm in x  0.02
+  Thumb_Distal_Pad         as published  0.00   moved by +2 mm in x  2.00
+
+x-extent of every thumb mesh of both hands [mm]; '<--' marks the ones not centred on x = 0:
+  L_Thumb_Distal_Collision.stl         -8.00 ..   8.00   centre   0.00 
+  L_Thumb_Distal_Gray.stl              -8.00 ..   8.00   centre   0.00 
+  L_Thumb_Distal_Pad.stl               -8.00 ..   8.00   centre   0.00 
+  L_Thumb_Middle_Collision.stl         -8.00 ..   8.00   centre   0.00 
+  L_Thumb_Middle_Gray.stl              -8.00 ..   8.00   centre   0.00 
+  L_Thumb_Middle_Pad.stl               -8.00 ..   8.00   centre  -0.00 
+  L_Thumb_Proximal_Collision1.stl      -8.02 ..   8.00   centre  -0.01 
+  L_Thumb_Proximal_Collision2.stl      -8.00 ..   8.00   centre   0.00 
+  L_Thumb_Proximal_Collision3.stl      -8.00 ..   8.00   centre  -0.00 
+  L_Thumb_Proximal_Collision4.stl      -8.00 ..   8.00   centre   0.00 
+  L_Thumb_Proximal_Gray.stl            -7.98 ..   8.08   centre   0.05 
+  L_Thumb_Proximal_Pad.stl             -7.97 ..   8.06   centre   0.05 
+  L_Thumb_Proximal_White.stl           -7.98 ..   8.05   centre   0.04 
+  L_Thumb_Yaw_Collision.stl            -8.60 ..   8.60   centre   0.00 
+  L_Thumb_Yaw_Gray.stl                 -8.60 ..   8.60   centre  -0.00 
+  R_Thumb_Distal_Collision.stl        -10.00 ..   6.00   centre  -2.00 <--
+  R_Thumb_Distal_Gray.stl             -10.00 ..   6.00   centre  -2.00 <--
+  R_Thumb_Distal_Pad.stl               -8.00 ..   8.00   centre   0.00 
+  R_Thumb_Middle_Collision.stl         -8.00 ..   8.00   centre  -0.00 
+  R_Thumb_Middle_Gray.stl              -8.00 ..   8.00   centre   0.00 
+  R_Thumb_Middle_Pad.stl               -8.00 ..   8.00   centre   0.00 
+  R_Thumb_Proximal_Collision1.stl      -8.03 ..   8.00   centre  -0.02 
+  R_Thumb_Proximal_Collision2.stl      -8.00 ..   8.00   centre   0.00 
+  R_Thumb_Proximal_Collision3.stl      -8.00 ..   8.00   centre  -0.00 
+  R_Thumb_Proximal_Collision4.stl      -8.00 ..   8.00   centre   0.00 
+  R_Thumb_Proximal_Gray.stl            -7.98 ..   8.08   centre   0.05 
+  R_Thumb_Proximal_Pad.stl             -7.97 ..   8.06   centre   0.05 
+  R_Thumb_Proximal_White.stl           -7.98 ..   8.05   centre   0.04 
+  R_Thumb_Yaw_Collision.stl            -8.60 ..   8.60   centre  -0.00 
+  R_Thumb_Yaw_Gray.stl                 -8.60 ..   8.60   centre  -0.00 

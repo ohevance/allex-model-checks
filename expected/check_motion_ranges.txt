@@ -1,0 +1,23 @@
+MJCF: 50 joints with a range, 48 actuators with a ctrlrange
+actuators whose ctrlrange differs from the joint range by more than 1e-5 rad: 0
+
+== demo1.npz: 8541 frames, dt 0.004999999888241291 s, 42.70 s, 48 joints
+joints of the motion without a range in the MJCF: []
+frames with at least one target outside its joint range: 4927 of 8541 (57.7 %)
+joint                           range [rad]  target min  target max       frames out           max excess  first..last [s]
+L_Thumb_Yaw_Joint      [  0.0000,  2.6180]     -0.9408      0.6572   1996 (23.4 %)   0.9408 rad ( 53.9 deg)  11.00..31.74
+L_Index_MCP_Joint      [ -0.1745,  1.5708]     -0.2319      1.4108    297 ( 3.5 %)   0.0574 rad (  3.3 deg)  30.32..34.06
+L_Middle_MCP_Joint     [ -0.1745,  1.5708]     -0.2673      1.3963    192 ( 2.2 %)   0.0928 rad (  5.3 deg)  33.18..34.14
+L_Ring_MCP_Joint       [ -0.1745,  1.5708]     -0.3337      1.4367    248 ( 2.9 %)   0.1592 rad (  9.1 deg)  10.97..34.20
+L_Little_MCP_Joint     [ -0.1745,  1.5708]     -0.3478      1.4645    234 ( 2.7 %)   0.1733 rad (  9.9 deg)  33.05..34.21
+R_Thumb_Yaw_Joint      [ -2.6180,  0.0000]     -0.5031      0.9408   3033 (35.5 %)   0.9408 rad ( 53.9 deg)  10.99..38.28
+R_Index_MCP_Joint      [ -0.1745,  1.5708]     -0.4161      1.4108    656 ( 7.7 %)   0.2415 rad ( 13.8 deg)  29.30..34.23
+R_Middle_MCP_Joint     [ -0.1745,  1.5708]     -0.4477      1.3963    362 ( 4.2 %)   0.2731 rad ( 15.6 deg)  32.44..34.25
+R_Ring_MCP_Joint       [ -0.1745,  1.5708]     -0.3770      1.4367    276 ( 3.2 %)   0.2025 rad ( 11.6 deg)  32.84..34.22
+R_Little_MCP_Joint     [ -0.1745,  1.5708]     -0.3102      1.4645    246 ( 2.9 %)   0.1357 rad (  7.8 deg)  32.94..34.17
+
+== hello.npz: 1680 frames, dt 0.004999999888241291 s, 8.40 s, 48 joints
+joints of the motion without a range in the MJCF: []
+frames with at least one target outside its joint range: 479 of 1680 (28.5 %)
+joint                           range [rad]  target min  target max       frames out           max excess  first..last [s]
+R_Thumb_Yaw_Joint      [ -2.6180,  0.0000]     -0.3316      0.2478    479 (28.5 %)   0.2478 rad ( 14.2 deg)   6.00.. 8.39

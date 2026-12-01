@@ -1,0 +1,17 @@
+MJCF: 12 joint equalities, 48 actuated joints; URDF: 12 mimic joints
+
+MJCF dependent (joint1)      depends on (joint2)        polycoef a0 a1   | URDF: who mimics whom
+Waist_Lower_Pitch_Joint      Waist_Upper_Pitch_Joint            0      -1 | Waist_Upper_Pitch_Joint mimics Waist_Lower_Pitch_Joint x -1   <-- joint1 is the actuated joint
+Waist_Lower_Pitch_Joint      Waist_Pitch_Dummy_Joint            0       1 | Waist_Pitch_Dummy_Joint mimics Waist_Lower_Pitch_Joint x 1   <-- joint1 is the actuated joint
+L_Thumb_IP_Joint             L_Thumb_MCP_Joint            -0.0015  0.6651 | L_Thumb_IP_Joint mimics L_Thumb_MCP_Joint x 0.731884995
+L_Index_DIP_Joint            L_Index_PIP_Joint          -0.003849  0.4269 | L_Index_DIP_Joint mimics L_Index_PIP_Joint x 0.656296489
+L_Middle_DIP_Joint           L_Middle_PIP_Joint         -0.003849  0.4269 | L_Middle_DIP_Joint mimics L_Middle_PIP_Joint x 0.656296489
+L_Ring_DIP_Joint             L_Ring_PIP_Joint           -0.003849  0.4269 | L_Ring_DIP_Joint mimics L_Ring_PIP_Joint x 0.656296489
+L_Little_DIP_Joint           L_Little_PIP_Joint         -0.003849  0.4269 | L_Little_DIP_Joint mimics L_Little_PIP_Joint x 0.656296489
+R_Thumb_IP_Joint             R_Thumb_MCP_Joint            -0.0015  0.6651 | R_Thumb_IP_Joint mimics R_Thumb_MCP_Joint x 0.731884995
+R_Index_DIP_Joint            R_Index_PIP_Joint          -0.003849  0.4269 | R_Index_DIP_Joint mimics R_Index_PIP_Joint x 0.656296489
+R_Middle_DIP_Joint           R_Middle_PIP_Joint         -0.003849  0.4269 | R_Middle_DIP_Joint mimics R_Middle_PIP_Joint x 0.656296489
+R_Ring_DIP_Joint             R_Ring_PIP_Joint           -0.003849  0.4269 | R_Ring_DIP_Joint mimics R_Ring_PIP_Joint x 0.656296489
+R_Little_DIP_Joint           R_Little_PIP_Joint         -0.003849  0.4269 | R_Little_DIP_Joint mimics R_Little_PIP_Joint x 0.656296489
+
+equalities whose dependent joint (joint1) is an actuated joint: 2 of 12

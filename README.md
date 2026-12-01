@@ -1,0 +1,40 @@
+# allex-model-checks
+
+Small scripts that read the public ALLEX robot description ([wirobotics-rih/allex_model](https://github.com/wirobotics-rih/allex_model)) and print the numbers behind the issues I reported there. They only read the model; none of its files are copied here.
+
+Checked against `allex_model` `main` at `5e12052` (README: v0.2.0). What each script printed at that commit is in [`expected/`](expected/).
+
+## Use
+
+```
+git clone https://github.com/wirobotics-rih/allex_model
+git clone https://github.com/ohevance/allex-model-checks
+cd allex_model
+python3 ../allex-model-checks/check_mesh_mirror.py .
+```
+
+Every script takes the path of the `allex_model` checkout as its only argument.
+
+| Script | What it prints | Needs |
+| --- | --- | --- |
+| `check_motion_ranges.py` | joint targets of the demo motions against the joint ranges of the MJCF | numpy |
+| `check_placeholder_inertia.py` | what the zero-mass placeholder inertials add to the composite inertia of each joint | numpy |
+| `check_mesh_mirror.py` | left/right mesh pairs: is `R_*.stl` the mirror image of `L_*.stl` | numpy |
+| `check_thumb_proximal_collision.py` | collision bits: which collision geoms can meet which | numpy (scipy for the volumes) |
+| `check_thumb_palm_sweep.py` | whether the thumb proximal link reaches the palm over the range of the two thumb base joints | numpy, scipy |
+| `check_inertial_mirror.py` | left/right inertials: mirrored, shared, or neither | numpy |
+| `check_fingertip_mass.py` | the mass MuJoCo infers for the bodies without `<inertial>` | numpy |
+| `check_optical_frames.py` | the URDF `*_optical_frame` links against REP 103 and the MJCF cameras | numpy |
+| `check_coupling.py` | which joint is the dependent one in each coupling, per format | standard library |
+| `check_gravcomp.py` | gravity compensation attributes, and what holding gravity costs without them | numpy |
+| `check_collision_meshes.py` | size of the collision meshes, and collision meshes that are copies of visual meshes | numpy (scipy for the hulls) |
+| `check_motion_pickle.py` | whether the shipped motion files need pickle to load | numpy |
+| `check_usd.py` | what `usd/ALLEX.usd` stores for masses, collision filters, joint couplings and layer documentation | numpy |
+| `usdc_reader.py` | minimal reader for USD crate files, used by `check_usd.py` | numpy |
+| `mujoco_confirm.py` | what MuJoCo itself reports for three of the points above | mujoco 3.2 or newer |
+
+## Notes
+
+- `check_thumb_palm_sweep.py` takes about two minutes, the others a few seconds.
+- `expected/` is what each script printed on my machine at the commit above.
+- License: BSD 3-Clause, the same as the description files of `allex_model`.

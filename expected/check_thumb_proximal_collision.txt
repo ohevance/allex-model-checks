@@ -1,0 +1,24 @@
+geoms: 245; with contype = conaffinity = 0 (visual): 135; others: 110
+contype / conaffinity of the others: [(1, 1), (2, 4)]
+geoms whose bits are not 1 / 1:
+  L_Thumb_Proximal_Collision1 on L_Thumb_Proximal_Link: contype 2, conaffinity 4
+
+partners by the bit rule (geoms on other bodies), and whether a default geom (1 / 1) can touch it:
+  L_Thumb_Proximal_Collision1: 0 of 106; default geom: False
+  R_Thumb_Proximal_Collision1: 105 of 106; default geom: True
+  L_Thumb_Proximal_Collision2: 106 of 106; default geom: True
+  R_Thumb_Proximal_Collision2: 105 of 106; default geom: True
+
+thumb proximal link, convex hull of each collision piece (y runs along the link, from the CMC joint to the MCP joint):
+  L piece 1: y   -1.23 ..  21.99   z  -12.67 ..  22.34 mm   volume   8930.7 mm3 = 56.8 % of the four
+  L piece 2: y   21.84 ..  29.84   z   -1.14 ..  22.50 mm   volume   2440.9 mm3 = 15.5 % of the four
+  L piece 3: y   29.66 ..  42.79   z    2.93 ..  22.75 mm   volume   3296.4 mm3 = 20.9 % of the four
+  L piece 4: y   42.71 ..  53.01   z    5.57 ..  17.22 mm   volume   1068.8 mm3 =  6.8 % of the four
+  L sum of the four: 15736.9 mm3
+  L visual shell (L_Thumb_Proximal_Gray): y   -6.92 ..  53.02   z  -17.55 ..  17.23 mm
+  R piece 1: y  -22.04 ..   6.91   z  -17.55 ..  22.34 mm   volume  12895.8 mm3 = 65.6 % of the four
+  R piece 2: y  -29.84 .. -21.84   z   -1.11 ..  22.50 mm   volume   2425.9 mm3 = 12.3 % of the four
+  R piece 3: y  -42.79 .. -29.66   z    2.93 ..  22.74 mm   volume   3264.0 mm3 = 16.6 % of the four
+  R piece 4: y  -53.00 .. -42.71   z    5.57 ..  17.23 mm   volume   1069.0 mm3 =  5.4 % of the four
+  R sum of the four: 19654.7 mm3
+  R visual shell (R_Thumb_Proximal_Gray): y  -53.02 ..   6.92   z  -17.55 ..  17.23 mm
