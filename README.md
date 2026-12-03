@@ -31,7 +31,8 @@ Every script takes the path of the `allex_model` checkout as its only argument. 
 | `check_motion_pickle.py` | whether the shipped motion files need pickle to load | numpy |
 | `check_usd.py` | what `usd/ALLEX.usd` stores for masses, collision filters, joint couplings and layer documentation | numpy |
 | `usd_inventory.py` | an inventory of `usd/ALLEX.usd`: prim types, applied schemas, physics attributes, and the rigid bodies without a mass | numpy |
-| `usdc_reader.py` | minimal reader for USD crate files, used by `check_usd.py` and `usd_inventory.py` | numpy |
+| `usd_couplings.py` | every joint coupling in `usd/ALLEX.usd`, joint by joint, in the Newton, MuJoCo and PhysX schemas | numpy |
+| `usdc_reader.py` | minimal reader for USD crate files, used by `check_usd.py`, `usd_inventory.py` and `usd_couplings.py` | numpy |
 | `mujoco_confirm.py` | what MuJoCo itself reports for three of the points above | mujoco 3.2 or newer |
 
 ## Notes

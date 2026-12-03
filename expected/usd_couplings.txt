@@ -1,0 +1,74 @@
+revolute joints with a coupling attribute or schema: 13
+L_Index_DIP_Joint
+   schemas: PhysxMimicJointAPI:rotY
+   newton: follows L_Index_PIP_Joint, coef0 -0.003849, coef1 0.656296, mimicEnabled -
+   mjc: target -, coef0..4 - - - - -, jointEnabled -
+   physx: rotY reference L_Index_PIP_Joint, gearing -0.656296, offset 0
+L_Little_DIP_Joint
+   schemas: PhysxMimicJointAPI:rotY
+   newton: follows L_Little_PIP_Joint, coef0 -0.003849, coef1 0.656296, mimicEnabled -
+   mjc: target -, coef0..4 - - - - -, jointEnabled -
+   physx: rotY reference L_Little_PIP_Joint, gearing -0.656296, offset 0
+L_Middle_DIP_Joint
+   schemas: PhysxMimicJointAPI:rotY
+   newton: follows L_Middle_PIP_Joint, coef0 -0.003849, coef1 0.656296, mimicEnabled -
+   mjc: target -, coef0..4 - - - - -, jointEnabled -
+   physx: rotY reference L_Middle_PIP_Joint, gearing -0.656296, offset 0
+L_Ring_DIP_Joint
+   schemas: PhysxMimicJointAPI:rotY
+   newton: follows L_Ring_PIP_Joint, coef0 -0.003849, coef1 0.656296, mimicEnabled -
+   mjc: target -, coef0..4 - - - - -, jointEnabled -
+   physx: rotY reference L_Ring_PIP_Joint, gearing -0.656296, offset 0
+L_Thumb_IP_Joint
+   schemas: PhysxMimicJointAPI:rotX
+   newton: follows L_Thumb_MCP_Joint, coef0 -0.0015, coef1 0.731885, mimicEnabled -
+   mjc: target -, coef0..4 - - - - -, jointEnabled -
+   physx: rotX reference L_Thumb_MCP_Joint, gearing -0.731885, offset 0
+R_Index_DIP_Joint
+   schemas: PhysxMimicJointAPI:rotY
+   newton: follows R_Index_PIP_Joint, coef0 -0.003849, coef1 0.656296, mimicEnabled -
+   mjc: target -, coef0..4 - - - - -, jointEnabled -
+   physx: rotY reference R_Index_PIP_Joint, gearing -0.656296, offset 0
+R_Little_DIP_Joint
+   schemas: PhysxMimicJointAPI:rotY
+   newton: follows R_Little_PIP_Joint, coef0 -0.003849, coef1 0.656296, mimicEnabled -
+   mjc: target -, coef0..4 - - - - -, jointEnabled -
+   physx: rotY reference R_Little_PIP_Joint, gearing -0.656296, offset 0
+R_Middle_DIP_Joint
+   schemas: PhysxMimicJointAPI:rotY
+   newton: follows R_Middle_PIP_Joint, coef0 -0.003849, coef1 0.656296, mimicEnabled -
+   mjc: target -, coef0..4 - - - - -, jointEnabled -
+   physx: rotY reference R_Middle_PIP_Joint, gearing -0.656296, offset 0
+R_Ring_DIP_Joint
+   schemas: PhysxMimicJointAPI:rotY
+   newton: follows R_Ring_PIP_Joint, coef0 -0.003849, coef1 0.656296, mimicEnabled -
+   mjc: target -, coef0..4 - - - - -, jointEnabled -
+   physx: rotY reference R_Ring_PIP_Joint, gearing -0.656296, offset 0
+R_Thumb_IP_Joint
+   schemas: PhysxMimicJointAPI:rotX
+   newton: follows R_Thumb_MCP_Joint, coef0 -0.0015, coef1 0.731885, mimicEnabled -
+   mjc: target -, coef0..4 - - - - -, jointEnabled -
+   physx: rotX reference R_Thumb_MCP_Joint, gearing -0.731885, offset 0
+Waist_Lower_Pitch_Joint
+   schemas: -
+   newton: follows Waist_Pitch_Dummy_Joint, coef0 -, coef1 1, mimicEnabled -
+   mjc: target -, coef0..4 - - - - -, jointEnabled -
+   physx: -
+Waist_Pitch_Dummy_Joint
+   schemas: PhysxMimicJointAPI:rotY
+   newton: follows Waist_Lower_Pitch_Joint, coef0 -, coef1 1, mimicEnabled -
+   mjc: target -, coef0..4 - - - - -, jointEnabled -
+   physx: rotY reference Waist_Lower_Pitch_Joint, gearing -1, offset 0
+Waist_Upper_Pitch_Joint
+   schemas: PhysxMimicJointAPI:rotY
+   newton: follows Waist_Lower_Pitch_Joint, coef0 -, coef1 -1, mimicEnabled -
+   mjc: target -, coef0..4 - - - - -, jointEnabled -
+   physx: rotY reference Waist_Lower_Pitch_Joint, gearing 1, offset 0
+summary:
+   NewtonMimicAPI applied: 0; newton:mimicJoint authored: 13
+   newton:mimicJoint without NewtonMimicAPI: ['L_Index_DIP_Joint', 'L_Little_DIP_Joint', 'L_Middle_DIP_Joint', 'L_Ring_DIP_Joint', 'L_Thumb_IP_Joint', 'R_Index_DIP_Joint', 'R_Little_DIP_Joint', 'R_Middle_DIP_Joint', 'R_Ring_DIP_Joint', 'R_Thumb_IP_Joint', 'Waist_Lower_Pitch_Joint', 'Waist_Pitch_Dummy_Joint', 'Waist_Upper_Pitch_Joint']
+   NewtonMimicAPI without newton:mimicJoint: []
+   MjcEqualityJointAPI applied: 0; mjc:target authored: 0
+   MjcEqualityJointAPI on: []
+   mjc:target without MjcEqualityJointAPI: []
+   PhysxMimicJointAPI applied: 12
