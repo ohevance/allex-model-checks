@@ -13,7 +13,7 @@ cd allex_model
 python3 ../allex-model-checks/check_mesh_mirror.py .
 ```
 
-Every script takes the path of the `allex_model` checkout as its only argument.
+Every script takes the path of the `allex_model` checkout as its only argument. For the layout of pull request [wirobotics-rih/allex_model#21](https://github.com/wirobotics-rih/allex_model/pull/21) (`v1/r1`, `v1/r2`), pass the revision folder instead, for example `v1/r2`.
 
 | Script | What it prints | Needs |
 | --- | --- | --- |
@@ -30,7 +30,8 @@ Every script takes the path of the `allex_model` checkout as its only argument.
 | `check_collision_meshes.py` | size of the collision meshes, and collision meshes that are copies of visual meshes | numpy (scipy for the hulls) |
 | `check_motion_pickle.py` | whether the shipped motion files need pickle to load | numpy |
 | `check_usd.py` | what `usd/ALLEX.usd` stores for masses, collision filters, joint couplings and layer documentation | numpy |
-| `usdc_reader.py` | minimal reader for USD crate files, used by `check_usd.py` | numpy |
+| `usd_inventory.py` | an inventory of `usd/ALLEX.usd`: prim types, applied schemas, physics attributes, and the rigid bodies without a mass | numpy |
+| `usdc_reader.py` | minimal reader for USD crate files, used by `check_usd.py` and `usd_inventory.py` | numpy |
 | `mujoco_confirm.py` | what MuJoCo itself reports for three of the points above | mujoco 3.2 or newer |
 
 ## Notes

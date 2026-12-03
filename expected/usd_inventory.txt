@@ -1,0 +1,45 @@
+file: usd/ALLEX.usd, 72059396 bytes
+creator: ['MuJoCo USD Converter v0.1.0']
+stage: defaultPrim ALLEX | metersPerUnit 1.0 | kilogramsPerUnit 1.0 | upAxis Z
+specs: 1198 prims, 7924 properties
+prim types (8):
+   Xform 323, (none) 273, Mesh 262, Scope 128, Material 125
+   PhysicsRevoluteJoint 60, PhysicsFixedJoint 17, Shader 10
+applied schemas (23):
+   PhysicsMassAPI 339, MaterialBindingAPI 263, PhysicsCollisionAPI 262, NewtonCollisionAPI 262, MjcCollisionAPI 262
+   PhysicsMeshCollisionAPI 262, NewtonMeshCollisionAPI 262, IsaacLinkAPI 78, PhysicsRigidBodyAPI 77, IsaacJointAPI 77
+   PhysxJointAPI 60, PhysicsDriveAPI:angular 60, PhysicsJointStateAPI:angular 60, PhysicsFilteredPairsAPI 33, PhysxMimicJointAPI:rotY 10
+   NodeDefAPI 10, PhysxMimicJointAPI:rotX 2, GeomModelAPI 1, IsaacRobotAPI 1, PhysxArticulationAPI 1
+   PhysicsArticulationRootAPI 1, PhysicsMaterialAPI 1, NewtonMaterialAPI 1
+physics property names, with the number of prims that carry each (44):
+   mjc:group 262, newton:contactGap 262, physics:approximation 262, physics:density 262, physics:collisionEnabled 124
+   physics:body0 77, physics:body1 77, physics:localPos0 77, physics:localPos1 77, physics:localRot0 77
+   physics:localRot1 77, physics:centerOfMass 77, physics:diagonalInertia 77, physics:mass 77, physics:principalAxes 77
+   physics:axis 60, physics:lowerLimit 60, physics:upperLimit 60, physxJoint:armature 48, physxJointAxis:angular:dynamicFrictionEffort 48
+   physxJointAxis:angular:staticFrictionEffort 48, physics:filteredPairs 33, physxJoint:jointFriction 14, newton:mimicCoef1 13, newton:mimicJoint 13
+   newton:mimicCoef0 10, physxMimicJoint:rotY:gearing 10, physxMimicJoint:rotY:offset 10, physxMimicJoint:rotY:referenceJoint 10, physxMimicJoint:rotY:referenceJointAxis 10
+   physxJointAxis:angular:viscousFrictionCoefficient 2, physxMimicJoint:rotX:gearing 2, physxMimicJoint:rotX:offset 2, physxMimicJoint:rotX:referenceJoint 2, physxMimicJoint:rotX:referenceJointAxis 2
+   isaac:physics:robotJoints 1, isaac:physics:robotLinks 1, newton:rollingFriction 1, newton:torsionalFriction 1, physics:dynamicFriction 1
+   physics:restitution 1, physics:staticFriction 1, newton:selfCollisionEnabled 1, physxArticulation:enabledSelfCollisions 1
+rigid bodies: 77 | with a physics:mass value: 77 | without: 0
+   rigid bodies with a value for: physics:mass 77, physics:density 0, physics:centerOfMass 77, physics:diagonalInertia 77, physics:principalAxes 77
+   rigid bodies with PhysicsMassAPI applied: 77
+colliders (PhysicsCollisionAPI): 262; prim types {'Mesh': 262}
+   physics:density on the colliders: {'1000.0': 262}
+   physics:mass on the colliders: {'None': 262}
+   physics:collisionEnabled on the colliders: {'None': 138, 'False': 124}
+   physics:approximation on the colliders: {'convexHull': 262}
+   physics:mass on prims that are neither a rigid body nor a collider: 0
+   physics:density on prims that are neither a rigid body nor a collider: 0
+fingertip bodies:
+   L_Index_Fingertip    mass 0.001942807 kg, diagonalInertia (7.577e-08, 5.174e-08, 4.44e-08), centerOfMass (-0.005055, -1.065e-05, -0.001274)
+   L_Little_Fingertip   mass 0.001942807 kg, diagonalInertia (7.577e-08, 5.174e-08, 4.44e-08), centerOfMass (-0.005055, -1.065e-05, -0.001274)
+   L_Middle_Fingertip   mass 0.001942807 kg, diagonalInertia (7.577e-08, 5.174e-08, 4.44e-08), centerOfMass (-0.005055, -1.065e-05, -0.001274)
+   L_Ring_Fingertip     mass 0.001942807 kg, diagonalInertia (7.577e-08, 5.174e-08, 4.44e-08), centerOfMass (-0.005055, -1.065e-05, -0.001274)
+   L_Thumb_Fingertip    mass 0.001942805 kg, diagonalInertia (7.577e-08, 5.174e-08, 4.44e-08), centerOfMass (1.065e-05, 0.001504, 0.005471)
+   R_Index_Fingertip    mass 0.001942807 kg, diagonalInertia (7.577e-08, 5.174e-08, 4.44e-08), centerOfMass (-0.005055, -1.065e-05, -0.001274)
+   R_Little_Fingertip   mass 0.001942807 kg, diagonalInertia (7.577e-08, 5.174e-08, 4.44e-08), centerOfMass (-0.005055, -1.065e-05, -0.001274)
+   R_Middle_Fingertip   mass 0.001942807 kg, diagonalInertia (7.577e-08, 5.174e-08, 4.44e-08), centerOfMass (-0.005055, -1.065e-05, -0.001274)
+   R_Ring_Fingertip     mass 0.001942807 kg, diagonalInertia (7.577e-08, 5.174e-08, 4.44e-08), centerOfMass (-0.005055, -1.065e-05, -0.001274)
+   R_Thumb_Fingertip    mass 0.001942812 kg, diagonalInertia (7.577e-08, 5.174e-08, 4.44e-08), centerOfMass (1.064e-05, -0.001504, 0.005471)
+filtered pairs: 74; bodies with the most partners: L_Thumb_Proximal_Link 59, L_Wrist_Pitch_Link 6, R_Wrist_Pitch_Link 6, Waist_Upper_Pitch_Link 4, L_Index_Roll_Link 2, L_Little_Roll_Link 2
