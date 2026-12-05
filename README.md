@@ -32,8 +32,11 @@ Every script takes the path of the `allex_model` checkout as its only argument. 
 | `check_usd.py` | what `usd/ALLEX.usd` stores for masses, collision filters, joint couplings and layer documentation | numpy |
 | `usd_inventory.py` | an inventory of `usd/ALLEX.usd`: prim types, applied schemas, physics attributes, and the rigid bodies without a mass | numpy |
 | `usd_couplings.py` | every joint coupling in `usd/ALLEX.usd`, joint by joint, in the Newton, MuJoCo and PhysX schemas | numpy |
-| `usdc_reader.py` | minimal reader for USD crate files, used by `check_usd.py`, `usd_inventory.py` and `usd_couplings.py` | numpy |
+| `usd_joint_values.py` | joint limits, armature, friction and drive gains of `usd/ALLEX.usd` against the MJCF, and the polynomial of each MJCF joint equality against the limits of its follower joint | numpy |
+| `usdc_reader.py` | minimal reader for USD crate files, used by the scripts that read `usd/ALLEX.usd` | numpy |
 | `mujoco_confirm.py` | what MuJoCo itself reports for three of the points above | mujoco 3.2 or newer |
+| `mujoco_gravcomp_readme.py` | the gravity compensation snippet of the `allex_model` README, run as written: the pose error with and without it | mujoco 3.2 or newer |
+| `mujoco_follower_limits.py` | what MuJoCo does when the follower joints of the finger couplings get the limits that `usd/ALLEX.usd` stores, and how far the shipped motions drive those couplings | mujoco 3.2 or newer, numpy |
 
 ## Notes
 

@@ -1,0 +1,34 @@
+revolute joints in the USD: 60 | joints in the MJCF: 60 | in both: 60
+only in the USD: []
+only in the MJCF: []
+physics:lowerLimit against MJCF range, lower end [deg]: equal 50, different 0, only in the USD 10, only in the MJCF 0, zero on one side and not set on the other 0
+      only in the USD: 0 on 10 (L_Index_DIP_Joint, L_Little_DIP_Joint, L_Middle_DIP_Joint, L_Ring_DIP_Joint, and 6 more)
+physics:upperLimit against MJCF range, upper end [deg]: equal 50, different 0, only in the USD 10, only in the MJCF 0, zero on one side and not set on the other 0
+      only in the USD: 65.86964 on 2 (L_Thumb_IP_Joint, R_Thumb_IP_Joint); 72.19261 on 8 (L_Index_DIP_Joint, L_Little_DIP_Joint, L_Middle_DIP_Joint, L_Ring_DIP_Joint, and 4 more)
+physxJoint:armature against MJCF armature: equal 48, different 0, only in the USD 0, only in the MJCF 0, zero on one side and not set on the other 0
+newton:armature: on no joint of the USD
+mjc:armature: on no joint of the USD
+physxJoint:jointFriction against MJCF frictionloss: equal 14, different 0, only in the USD 0, only in the MJCF 34, zero on one side and not set on the other 10
+      only in the MJCF: 0.01379956 on 8 (L_Index_ABAD_Joint, L_Little_ABAD_Joint, L_Middle_ABAD_Joint, L_Ring_ABAD_Joint, and 4 more); 0.0185 on 2 (L_Thumb_MCP_Joint, R_Thumb_MCP_Joint); 0.02103825 on 8 (L_Index_PIP_Joint, L_Little_PIP_Joint, L_Middle_PIP_Joint, L_Ring_PIP_Joint, and 4 more); 0.03874 on 2 (L_Thumb_Yaw_Joint, R_Thumb_Yaw_Joint); 0.04563921 on 8 (L_Index_MCP_Joint, L_Little_MCP_Joint, L_Middle_MCP_Joint, L_Ring_MCP_Joint, and 4 more); 0.05879 on 2 (L_Thumb_CMC_Joint, R_Thumb_CMC_Joint); 0.1501 on 1 (Neck_Yaw_Joint); 0.33968 on 1 (Neck_Pitch_Joint); 2.31675 on 1 (Waist_Lower_Pitch_Joint); 4.361 on 1 (Waist_Yaw_Joint)
+physxJointAxis:angular:staticFrictionEffort against MJCF frictionloss: equal 48, different 0, only in the USD 0, only in the MJCF 0, zero on one side and not set on the other 10
+physxJointAxis:angular:dynamicFrictionEffort against MJCF frictionloss: equal 48, different 0, only in the USD 0, only in the MJCF 0, zero on one side and not set on the other 10
+newton:friction: on no joint of the USD
+physxJointAxis:angular:viscousFrictionCoefficient against MJCF damping: equal 2, different 0, only in the USD 0, only in the MJCF 0, zero on one side and not set on the other 56
+drive:angular:physics:stiffness against MJCF actuator kp [per deg]: equal 48, different 0, only in the USD 0, only in the MJCF 0, zero on one side and not set on the other 0
+drive:angular:physics:damping against MJCF actuator kv [per deg]: equal 48, different 0, only in the USD 0, only in the MJCF 0, zero on one side and not set on the other 0
+drive:angular:physics:maxForce against MJCF actuatorfrcrange, upper end: equal 48, different 0, only in the USD 0, only in the MJCF 0, zero on one side and not set on the other 0
+joint properties that are not compared above: 0
+joint equalities of the MJCF: 12 (joint1 = polynomial of joint2; all angles in degrees)
+   joint1                     joint2                     polynomial over the range of joint2  USD limits of joint1   MJCF range of joint1   URDF limits of joint1  polynomial against the USD limits
+   Waist_Lower_Pitch_Joint    Waist_Upper_Pitch_Joint    -30.00 .. 60.00                      -30.00 .. 60.00        -30.00 .. 60.00        -30.00 .. 60.00        inside
+   Waist_Lower_Pitch_Joint    Waist_Pitch_Dummy_Joint    -30.00 .. 60.00                      -30.00 .. 60.00        -30.00 .. 60.00        -30.00 .. 60.00        inside
+   L_Thumb_IP_Joint           L_Thumb_MCP_Joint          -0.09 .. 65.31                       0.00 .. 65.87          -                      0.00 .. 65.87          0.09 below
+   L_Index_DIP_Joint          L_Index_PIP_Joint          -0.22 .. 79.82                       0.00 .. 72.19          -                      0.00 .. 72.19          0.22 below, 7.63 above
+   L_Middle_DIP_Joint         L_Middle_PIP_Joint         -0.22 .. 79.82                       0.00 .. 72.19          -                      0.00 .. 72.19          0.22 below, 7.63 above
+   L_Ring_DIP_Joint           L_Ring_PIP_Joint           -0.22 .. 79.82                       0.00 .. 72.19          -                      0.00 .. 72.19          0.22 below, 7.63 above
+   L_Little_DIP_Joint         L_Little_PIP_Joint         -0.22 .. 79.82                       0.00 .. 72.19          -                      0.00 .. 72.19          0.22 below, 7.63 above
+   R_Thumb_IP_Joint           R_Thumb_MCP_Joint          -0.09 .. 65.31                       0.00 .. 65.87          -                      0.00 .. 65.87          0.09 below
+   R_Index_DIP_Joint          R_Index_PIP_Joint          -0.22 .. 79.82                       0.00 .. 72.19          -                      0.00 .. 72.19          0.22 below, 7.63 above
+   R_Middle_DIP_Joint         R_Middle_PIP_Joint         -0.22 .. 79.82                       0.00 .. 72.19          -                      0.00 .. 72.19          0.22 below, 7.63 above
+   R_Ring_DIP_Joint           R_Ring_PIP_Joint           -0.22 .. 79.82                       0.00 .. 72.19          -                      0.00 .. 72.19          0.22 below, 7.63 above
+   R_Little_DIP_Joint         R_Little_PIP_Joint         -0.22 .. 79.82                       0.00 .. 72.19          -                      0.00 .. 72.19          0.22 below, 7.63 above
