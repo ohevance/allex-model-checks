@@ -1,0 +1,29 @@
+A: v1/r1 with the inertials of the arm links taken from v0.1.3 (10 bodies)
+B: v1/r1 as published
+pose: all joints at zero (arms hanging)
+   joint                    gravity torque A         B     B - A [N m] | inertia about the axis A         B   B / A [kg m^2] | mass below A        B [kg]
+   L_Shoulder_Pitch_Joint             -3.667    -5.369    -1.702       |                  1.38210   1.38017    1.00          |       12.109   12.109
+   L_Shoulder_Roll_Joint               0.015     5.245     5.230       |                  1.44217   1.57456    1.09          |       11.093   11.093
+   L_Shoulder_Yaw_Joint                0.000     0.000     0.000       |                  0.01553   0.21577   13.89          |        8.224    8.224
+   L_Elbow_Joint                      -2.530    -2.235     0.296       |                  0.36279   0.35806    0.99          |        4.680    4.680
+   L_Wrist_Yaw_Joint                   0.000     0.000     0.000       |                  0.00476   0.01354    2.84          |        4.021    4.021
+   L_Wrist_Roll_Joint                  0.019     0.019     0.000       |                  0.02560   0.02560    1.00          |        1.395    1.395
+   L_Wrist_Pitch_Joint                -0.132    -0.132     0.000       |                  0.01738   0.01738    1.00          |        1.223    1.223
+pose: left shoulder pitch at -90 deg (arm held out forward)
+   joint                    gravity torque A         B     B - A [N m] | inertia about the axis A         B   B / A [kg m^2] | mass below A        B [kg]
+   L_Shoulder_Pitch_Joint             24.339    19.998    -4.341       |                  1.38210   1.38017    1.00          |       12.109   12.109
+   L_Shoulder_Roll_Joint              -6.520    -5.127     1.393       |                  1.44217   1.57456    1.09          |       11.093   11.093
+   L_Shoulder_Yaw_Joint                0.226    -6.504    -6.730       |                  0.01553   0.21577   13.89          |        8.224    8.224
+   L_Elbow_Joint                       9.534     9.553     0.020       |                  0.36279   0.35806    0.99          |        4.680    4.680
+   L_Wrist_Yaw_Joint                   0.096     0.094    -0.002       |                  0.00476   0.01354    2.84          |        4.021    4.021
+   L_Wrist_Roll_Joint                 -0.414    -0.414     0.000       |                  0.02560   0.02560    1.00          |        1.395    1.395
+   L_Wrist_Pitch_Joint                 1.267     1.267     0.000       |                  0.01738   0.01738    1.00          |        1.223    1.223
+pose: left elbow at -90 deg
+   joint                    gravity torque A         B     B - A [N m] | inertia about the axis A         B   B / A [kg m^2] | mass below A        B [kg]
+   L_Shoulder_Pitch_Joint              8.480     6.492    -1.988       |                  1.06112   1.03959    0.98          |       12.109   12.109
+   L_Shoulder_Roll_Joint               0.015     5.245     5.230       |                  0.66277   0.79636    1.20          |       11.093   11.093
+   L_Shoulder_Yaw_Joint                0.000     0.000     0.000       |                  0.42138   0.60090    1.43          |        8.224    8.224
+   L_Elbow_Joint                      10.046    10.045     0.000       |                  0.36279   0.35806    0.99          |        4.680    4.680
+   L_Wrist_Yaw_Joint                  -0.020    -0.022    -0.002       |                  0.00476   0.01354    2.84          |        4.021    4.021
+   L_Wrist_Roll_Joint                  0.000     0.000     0.000       |                  0.02560   0.02560    1.00          |        1.395    1.395
+   L_Wrist_Pitch_Joint                 1.321     1.321     0.000       |                  0.01738   0.01738    1.00          |        1.223    1.223

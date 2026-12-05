@@ -1,0 +1,36 @@
+model: v1/r1
+clumps (a jointed body with the bodies fixed to it) that have mass and visual meshes: 61
+1. centre of mass outside the convex hull of the clump's visual meshes by more than 1 mm: 6
+   L_Upper_Arm_Link           mass  3.5443 kg, centre of mass (-0.0247, -0.2058, 0.0002) m,  147.8 mm outside
+   R_Upper_Arm_Link           mass  3.5443 kg, centre of mass (-0.0247, -0.2058, 0.0000) m,  147.8 mm outside
+   L_Shoulder_Pitch_Link      mass  1.0154 kg, centre of mass (-0.0007, 0.0819, -0.0900) m,   47.8 mm outside
+   R_Shoulder_Pitch_Link      mass  1.0154 kg, centre of mass (-0.0007, -0.0819, -0.0900) m,   47.8 mm outside
+   L_Shoulder_RollYaw_Link    mass  2.8690 kg, centre of mass (0.0002, 0.0687, 0.0188) m,    5.6 mm outside
+   R_Shoulder_RollYaw_Link    mass  2.8690 kg, centre of mass (-0.0001, 0.0687, 0.0188) m,    5.6 mm outside
+2. elongated clumps whose axis of least inertia is more than 45 deg away from the long axis of the meshes: 4
+   L_Forearm_Link             mass  2.6266 kg, angle  89.8 deg, axis of least inertia (1.000, 0.006, 0.001), long axis of the meshes (-0.005, 0.000, 1.000)
+   R_Forearm_Link             mass  2.6266 kg, angle  89.8 deg, axis of least inertia (1.000, 0.006, 0.001), long axis of the meshes (-0.005, 0.000, 1.000)
+   L_Upper_Arm_Link           mass  3.5443 kg, angle  89.6 deg, axis of least inertia (-0.089, 0.996, -0.001), long axis of the meshes (-0.082, 0.000, 0.997)
+   R_Upper_Arm_Link           mass  3.5443 kg, angle  89.6 deg, axis of least inertia (-0.089, 0.996, -0.001), long axis of the meshes (-0.082, 0.000, 0.997)
+3. clumps of 0.05 kg or more (hull: centre of mass inside or outside the convex hull, with the distance to its surface, 'surface' when it is outside by 1 mm or less; solid: distance from the centre of mass to the centroid of the hull taken as a uniform solid):
+   Base_Link                  bodies  1 mass  3.0000 kg | hull inside    71.4 mm | solid   70.2 mm | not elongated
+   Waist_Yaw_Link             bodies  1 mass  3.6264 kg | hull inside    46.4 mm | solid   42.5 mm | not elongated
+   Waist_Pitch_Back_Link      bodies  1 mass  0.9409 kg | hull inside    24.6 mm | solid   13.1 mm | axis angle   0.4 deg
+   Waist_Lower_Pitch_Link     bodies  1 mass  5.7598 kg | hull inside    32.2 mm | solid   60.7 mm | axis angle   6.3 deg
+   Waist_Upper_Pitch_Link     bodies  2 mass  3.2474 kg | hull inside    73.9 mm | solid   13.2 mm | not elongated
+   Neck_Pitch_Link            bodies  1 mass  0.3704 kg | hull inside    28.5 mm | solid   32.1 mm | not elongated
+   Neck_Yaw_Link              bodies  4 mass  1.8850 kg | hull inside    57.2 mm | solid   35.1 mm | not elongated
+   L_Shoulder_Pitch_Link      bodies  1 mass  1.0154 kg | hull outside   47.8 mm | solid  123.8 mm | not elongated
+   L_Shoulder_RollYaw_Link    bodies  1 mass  2.8690 kg | hull outside    5.6 mm | solid  106.8 mm | not elongated
+   L_Upper_Arm_Link           bodies  1 mass  3.5443 kg | hull outside  147.8 mm | solid  273.3 mm | axis angle  89.6 deg
+   L_Elbow_Link               bodies  1 mass  0.6587 kg | hull inside    34.6 mm | solid   31.5 mm | not elongated
+   L_Forearm_Link             bodies  1 mass  2.6266 kg | hull inside    47.5 mm | solid   21.8 mm | axis angle  89.8 deg
+   L_Wrist_Roll_Link          bodies  1 mass  0.1720 kg | hull surface    0.6 mm | solid   12.2 mm | axis angle   5.8 deg
+   L_Wrist_Pitch_Link         bodies  2 mass  0.9738 kg | hull inside    23.6 mm | solid   38.1 mm | not elongated
+   R_Shoulder_Pitch_Link      bodies  1 mass  1.0154 kg | hull outside   47.8 mm | solid  123.8 mm | not elongated
+   R_Shoulder_RollYaw_Link    bodies  1 mass  2.8690 kg | hull outside    5.6 mm | solid  107.0 mm | not elongated
+   R_Upper_Arm_Link           bodies  1 mass  3.5443 kg | hull outside  147.8 mm | solid  273.1 mm | axis angle  89.6 deg
+   R_Elbow_Link               bodies  1 mass  0.6587 kg | hull inside    34.8 mm | solid   31.5 mm | not elongated
+   R_Forearm_Link             bodies  1 mass  2.6266 kg | hull inside    47.5 mm | solid   21.8 mm | axis angle  89.8 deg
+   R_Wrist_Roll_Link          bodies  1 mass  0.1720 kg | hull surface    0.6 mm | solid   12.2 mm | axis angle   5.8 deg
+   R_Wrist_Pitch_Link         bodies  2 mass  0.9738 kg | hull inside    23.6 mm | solid   38.1 mm | not elongated
